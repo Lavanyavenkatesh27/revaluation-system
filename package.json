@@ -1,0 +1,22 @@
+{
+  "name": "automated-revaluation-system",
+  "version": "1.0.0",
+  "description": "Automated Paper Revaluation System using OCR with Fair and Transparent Results",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "npm run build:functions && npm run build:frontend",
+    "build:functions": "cd netlify/functions && npm install",
+    "build:frontend": "cd frontend && npm install && npm run build",
+    "netlify:build": "npm run build"
+  },
+  "keywords": ["ocr", "education", "evaluation", "mern", "react", "node"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

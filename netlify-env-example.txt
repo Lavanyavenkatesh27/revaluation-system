@@ -1,0 +1,8 @@
+# Netlify Environment Variables
+# Add these in your Netlify dashboard under Site settings > Environment variables
+
+# Backend API URL (you'll need to deploy your backend separately)
+VITE_API_URL=https://your-backend-url.herokuapp.com
+
+# For local development
+# VITE_API_URL=http://localhost:5000
